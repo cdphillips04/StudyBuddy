@@ -23,7 +23,7 @@ The source PDF is loaded using PyMuPDFLoader and split into overlapping text chu
 
 The all-MiniLM-L6-v2 model from HuggingFace Sentence Transformers embeds the text chunks. These embeddings are stored in a FAISS index for efficient similarity search. A copy of the index is saved locally so embeddings are not regenerated on every run.
 
-![Embedding pipeline](studybuddy_readme/pipeline-embeddings.png)
+![Embedding pipeline](images/pipeline-embeddings.png)
 
 **2. Generating a question** (`streamlit_model.py`)
 
@@ -35,7 +35,7 @@ The prompt template describes the model's role as a quiz generator and instructs
 
 
 
-![Generation pipeline](studybuddy_readme/pipeline-generation.png)
+![Generation pipeline](images/pipeline-generation.png)
 
 ## Features
 
@@ -50,11 +50,11 @@ The prompt template describes the model's role as a quiz generator and instructs
 
 | Question hidden | Answer revealed |
 |---|---|
-| ![Random mode, answer hidden](studybuddy_readme/screenshot-random-hidden.png) | ![Random mode, answer shown](studybuddy_readme/screenshot-random-shown.png) |
+| ![Random mode, answer hidden](images/screenshot-random-hidden.png) | ![Random mode, answer shown](images/screenshot-random-shown.png) |
 
 **Topic-specific mode**
 
-![Topic-specific mode](studybuddy_readme/screenshot-topic.png)
+![Topic-specific mode](images/screenshot-topic.png)
 
 ## Setup
 
